@@ -1,0 +1,20 @@
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Python (in case scripts are added later)
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary verification data
+*.json
+!package.json
+!package-lock.json
+
+# Logs
+*.log
